@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0e14;
+  color: #c9d1d9;
+}
+
+::selection {
+  background: #c792ea;
+  color: #0a0e14;
+}
+
+:focus-visible {
+  outline: 2px solid #61afef;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
